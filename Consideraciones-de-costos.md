@@ -27,7 +27,7 @@ Otro costo que se puede notar es el de firestore que el utilizado en la aplicaci
 
 ![image](https://github.com/garza3390/Proyecto3SOA/assets/155667010/057986fb-ff77-427d-8114-0fdc01a52e17)
 
-
+Para más información del costo de firebase se recomienda visitar: https://firebase.google.com/pricing?sjid=9848668389647058641-NA
 
 # Otras oportunidades de optimización de costos.
 
