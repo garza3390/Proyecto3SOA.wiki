@@ -19,6 +19,15 @@ Para esta, una oportunidad de optimización puede ser el desarrollo de un sistem
 
 # Database Firebase:
 
+Como se puede observar en la imagen para firebase no hay cobros para la parte de testing, analitica, chequeo de aplicación, y distribuación de aplicación, sin embargo existen cobtros para el hosting a partir de los 5GB, en la parte de autenticación se pueden utilizar gratuitamente hasta 10 mensajes de texto y hasta 50k MAUs a partir de esto rigen los precios de google cloud disponibles en la página: https://cloud.google.com/identity-platform/pricing
+
+![image](https://github.com/garza3390/Proyecto3SOA/assets/155667010/bf1e8196-d65f-40a2-8280-99a2dde87a8a)
+
+Otro costo que se puede notar es el de firestore que el utilizado en la aplicación para el almacenamiento de datos en las bases de datos json que posee este servicio, se puede almacenar hasta 1 GB de datos en total en la modalidad gratuita, se pueden hasta 20 mil escrituras y 50 mil lecturas, también 20 mil elminaciones gratuitas
+
+![image](https://github.com/garza3390/Proyecto3SOA/assets/155667010/057986fb-ff77-427d-8114-0fdc01a52e17)
+
+
 
 # Otras oportunidades de optimización de costos.
 
