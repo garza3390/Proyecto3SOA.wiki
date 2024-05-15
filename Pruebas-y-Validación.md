@@ -18,7 +18,7 @@ Al incio se tuvo varios problemas, algunas pruebas a las funciones estaban resul
 
 ### Reesultados finales
 
-Las pruebas fueron modificadas dando como resultado lo siguiente, donde se puede observar que las pruebas fuerone exitosas
+Las pruebas fueron modificadas dando como resultado lo siguiente, donde se puede observar que las pruebas fueron exitosas
 
 ![image](https://github.com/garza3390/Proyecto3SOA/assets/155667010/8d9abcd8-605b-45e1-877a-7377b38a44ad)
 
